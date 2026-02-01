@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-page="services">
+<head>
+  <meta charset="UTF-8" />
+  <title>SoundDrift Audio | Services</title>
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/styles.css" />
+
+</head>
+<body class="bg-black text-white font-sans">
+
+<header class="sticky top-0 z-50 bg-black/70 backdrop-blur border-b border-zinc-800">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between gap-6">
+    <a href="index.html" class="flex items-center gap-3 min-w-[240px]">
+      <div class="h-11 w-11 rounded-xl bg-black border border-zinc-800 overflow-hidden grid place-items-center">
+        <img src="logo.png" alt="SoundDrift Audio logo" class="h-full w-full object-contain p-1" />
+      </div>
+      <div>
+        <div class="text-white font-semibold leading-none">SoundDrift Audio</div>
+        <div class="text-xs text-gray-400 mt-1">Orlando • Central Florida</div>
+      </div>
+    </a>
+
+    <nav class="flex items-center gap-2">
+      <a data-page="home" href="index.html" class="navlink px-4 py-2 rounded-xl text-sm border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900">Home</a>
+      <a data-page="services" href="services.html" class="navlink px-4 py-2 rounded-xl text-sm border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900">Services</a>
+      <a data-page="contact" href="contact.html" class="navlink px-4 py-2 rounded-xl text-sm border border-zinc-800 hover:border-zinc-700 hover:bg-zinc-900">Contact</a>
+      <a href="contact.html#quote" class="hidden sm:inline-flex bg-[#E7C87A] text-black hover:bg-[#d6b968] px-4 py-2 rounded-xl font-semibold btnlift">
+        Request a Quote
+      </a>
+    </nav>
+  </div>
+</header>
+
+
+<section class="py-20 bg-gradient-to-b from-black to-zinc-900">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-3xl reveal">
+      <h1 class="text-4xl md:text-5xl font-bold">
+        <span class="text-white">Services</span> <span class="text-[#E7C87A]">Built for Real-World Shows</span>
+      </h1>
+      <p class="mt-5 text-gray-200 leading-relaxed">
+        Click a tab to explore each service.
+      </p>
+    </div>
+
+    <div id="tabs" class="mt-10 reveal">
+      <div class="flex flex-wrap gap-2">
+        <button class="tabbtn px-4 py-2 rounded-xl text-sm border border-zinc-800 bg-zinc-900 hover:bg-zinc-800" data-tab="live">Live Sound</button>
+        <button class="tabbtn px-4 py-2 rounded-xl text-sm border border-zinc-800 bg-zinc-900 hover:bg-zinc-800" data-tab="corporate">Corporate AV</button>
+        <button class="tabbtn px-4 py-2 rounded-xl text-sm border border-zinc-800 bg-zinc-900 hover:bg-zinc-800" data-tab="church">Church Audio</button>
+      </div>
+
+      <div class="mt-6">
+        <div class="tabpanel bg-black border border-zinc-800 rounded-3xl p-7" data-tab="live">
+          <div class="flex items-center justify-between">
+            <div class="text-white font-semibold text-2xl">Live Sound</div>
+            <button class="gallery-item text-sm border border-zinc-700 px-3 py-2 rounded-xl hover:bg-zinc-900" data-src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221600%22%20height%3D%22900%22%3E%0A%3Cdefs%3E%0A%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230a0a0a%22/%3E%0A%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231a1a1a%22/%3E%0A%20%20%3C/linearGradient%3E%0A%3C/defs%3E%0A%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%0A%3Ccircle%20cx%3D%22260%22%20cy%3D%22240%22%20r%3D%22210%22%20fill%3D%22rgba%28231%2C200%2C122%2C0.16%29%22/%3E%0A%3Ccircle%20cx%3D%221380%22%20cy%3D%22740%22%20r%3D%22280%22%20fill%3D%22rgba%28231%2C200%2C122%2C0.10%29%22/%3E%0A%3Ctext%20x%3D%2280%22%20y%3D%22520%22%20font-family%3D%22Inter%2C%20Arial%22%20font-size%3D%2290%22%20fill%3D%22%23E7C87A%22%20font-weight%3D%22700%22%3EFOH%20Mix%3C/text%3E%0A%3Ctext%20x%3D%2280%22%20y%3D%22610%22%20font-family%3D%22Inter%2C%20Arial%22%20font-size%3D%2238%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.70%29%22%3ESoundDrift%20Audio%20%E2%80%A2%20Orlando%3C/text%3E%0A%3C/svg%3E" data-title="FOH Mix">Preview</button>
+          </div>
+          <ul class="mt-6 space-y-3 text-gray-200">
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">PA setup and tuning</span></li>
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">Wireless/IEM coordination</span></li>
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">Band mixes and monitor support</span></li>
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">Fast, organized changeovers</span></li>
+          </ul>
+          <div class="mt-8">
+            <a href="contact.html#quote" class="inline-flex bg-[#E7C87A] text-black hover:bg-[#d6b968] px-6 py-3 rounded-xl font-semibold btnlift">Request a Quote</a>
+          </div>
+        </div>
+
+        <div class="tabpanel hidden bg-black border border-zinc-800 rounded-3xl p-7" data-tab="corporate">
+          <div class="flex items-center justify-between">
+            <div class="text-white font-semibold text-2xl">Corporate AV</div>
+            <button class="gallery-item text-sm border border-zinc-700 px-3 py-2 rounded-xl hover:bg-zinc-900" data-src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221600%22%20height%3D%22900%22%3E%0A%3Cdefs%3E%0A%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230a0a0a%22/%3E%0A%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231a1a1a%22/%3E%0A%20%20%3C/linearGradient%3E%0A%3C/defs%3E%0A%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%0A%3Ccircle%20cx%3D%22260%22%20cy%3D%22240%22%20r%3D%22210%22%20fill%3D%22rgba%28231%2C200%2C122%2C0.16%29%22/%3E%0A%3Ccircle%20cx%3D%221380%22%20cy%3D%22740%22%20r%3D%22280%22%20fill%3D%22rgba%28231%2C200%2C122%2C0.10%29%22/%3E%0A%3Ctext%20x%3D%2280%22%20y%3D%22520%22%20font-family%3D%22Inter%2C%20Arial%22%20font-size%3D%2290%22%20fill%3D%22%23E7C87A%22%20font-weight%3D%22700%22%3ECorporate%20AV%3C/text%3E%0A%3Ctext%20x%3D%2280%22%20y%3D%22610%22%20font-family%3D%22Inter%2C%20Arial%22%20font-size%3D%2238%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.70%29%22%3ESoundDrift%20Audio%20%E2%80%A2%20Orlando%3C/text%3E%0A%3C/svg%3E" data-title="Corporate AV">Preview</button>
+          </div>
+          <ul class="mt-6 space-y-3 text-gray-200">
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">Speech clarity and gain staging</span></li>
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">Playback and cue management</span></li>
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">Panel / Q&A microphone support</span></li>
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">Professional show flow</span></li>
+          </ul>
+          <div class="mt-8">
+            <a href="contact.html#quote" class="inline-flex bg-[#E7C87A] text-black hover:bg-[#d6b968] px-6 py-3 rounded-xl font-semibold btnlift">Request a Quote</a>
+          </div>
+        </div>
+
+        <div class="tabpanel hidden bg-black border border-zinc-800 rounded-3xl p-7" data-tab="church">
+          <div class="flex items-center justify-between">
+            <div class="text-white font-semibold text-2xl">Church Audio</div>
+            <button class="gallery-item text-sm border border-zinc-700 px-3 py-2 rounded-xl hover:bg-zinc-900" data-src="data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%221600%22%20height%3D%22900%22%3E%0A%3Cdefs%3E%0A%20%20%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%0A%20%20%20%20%3Cstop%20offset%3D%220%22%20stop-color%3D%22%230a0a0a%22/%3E%0A%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231a1a1a%22/%3E%0A%20%20%3C/linearGradient%3E%0A%3C/defs%3E%0A%3Crect%20width%3D%22100%25%22%20height%3D%22100%25%22%20fill%3D%22url%28%23g%29%22/%3E%0A%3Ccircle%20cx%3D%22260%22%20cy%3D%22240%22%20r%3D%22210%22%20fill%3D%22rgba%28231%2C200%2C122%2C0.16%29%22/%3E%0A%3Ccircle%20cx%3D%221380%22%20cy%3D%22740%22%20r%3D%22280%22%20fill%3D%22rgba%28231%2C200%2C122%2C0.10%29%22/%3E%0A%3Ctext%20x%3D%2280%22%20y%3D%22520%22%20font-family%3D%22Inter%2C%20Arial%22%20font-size%3D%2290%22%20fill%3D%22%23E7C87A%22%20font-weight%3D%22700%22%3EChurch%20Audio%3C/text%3E%0A%3Ctext%20x%3D%2280%22%20y%3D%22610%22%20font-family%3D%22Inter%2C%20Arial%22%20font-size%3D%2238%22%20fill%3D%22rgba%28255%2C255%2C255%2C0.70%29%22%3ESoundDrift%20Audio%20%E2%80%A2%20Orlando%3C/text%3E%0A%3C/svg%3E" data-title="Church Audio">Preview</button>
+          </div>
+          <ul class="mt-6 space-y-3 text-gray-200">
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">Worship mix support</span></li>
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">Volunteers and team support</span></li>
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">Special events and productions</span></li>
+            <li class="flex items-start gap-3"><span class="text-[#E7C87A]">✓</span><span class="text-white font-medium">System troubleshooting</span></li>
+          </ul>
+          <div class="mt-8">
+            <a href="contact.html#quote" class="inline-flex bg-[#E7C87A] text-black hover:bg-[#d6b968] px-6 py-3 rounded-xl font-semibold btnlift">Request a Quote</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-20 bg-black">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="reveal">
+      <h2 class="text-3xl font-semibold">FAQ</h2>
+      <p class="mt-3 text-gray-400">Tap to expand.</p>
+    </div>
+
+    <div class="mt-10 grid md:grid-cols-2 gap-6">
+      <div class="faq-item reveal bg-zinc-900 border border-zinc-800 rounded-3xl p-6">
+        <button class="faq-q w-full text-left flex items-center justify-between" aria-expanded="false" type="button">
+          <span class="text-white font-semibold">Do you provide speakers & microphones?</span>
+          <span class="text-[#E7C87A]">+</span>
+        </button>
+        <div class="faq-a overflow-hidden text-gray-300 mt-3" style="max-height:0px;">
+          Yes — depending on the event needs. Tell us venue, audience size, and timeline so we can spec the right package.
+        </div>
+      </div>
+
+      <div class="faq-item reveal bg-zinc-900 border border-zinc-800 rounded-3xl p-6">
+        <button class="faq-q w-full text-left flex items-center justify-between" aria-expanded="false" type="button">
+          <span class="text-white font-semibold">How soon should I book?</span>
+          <span class="text-[#E7C87A]">+</span>
+        </button>
+        <div class="faq-a overflow-hidden text-gray-300 mt-3" style="max-height:0px;">
+          Earlier is better, especially for weekends. If it’s time-sensitive, reach out anyway — we respond quickly.
+        </div>
+      </div>
+
+      <div class="faq-item reveal bg-zinc-900 border border-zinc-800 rounded-3xl p-6">
+        <button class="faq-q w-full text-left flex items-center justify-between" aria-expanded="false" type="button">
+          <span class="text-white font-semibold">Can you work with a venue’s system?</span>
+          <span class="text-[#E7C87A]">+</span>
+        </button>
+        <div class="faq-a overflow-hidden text-gray-300 mt-3" style="max-height:0px;">
+          Absolutely — we can patch into house systems and coordinate with venue tech staff for smooth changeovers.
+        </div>
+      </div>
+
+      <div class="faq-item reveal bg-zinc-900 border border-zinc-800 rounded-3xl p-6">
+        <button class="faq-q w-full text-left flex items-center justify-between" aria-expanded="false" type="button">
+          <span class="text-white font-semibold">What info helps you quote faster?</span>
+          <span class="text-[#E7C87A]">+</span>
+        </button>
+        <div class="faq-a overflow-hidden text-gray-300 mt-3" style="max-height:0px;">
+          Date, city/venue, audience size, start/end times, and whether it’s band/DJ/speakers. That’s it.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="border-t border-zinc-800 bg-black">
+  <div class="max-w-6xl mx-auto px-6 py-10 grid md:grid-cols-3 gap-8">
+    <div>
+      <div class="text-white font-semibold">SoundDrift Audio</div>
+      <p class="mt-3 text-sm text-gray-400 leading-relaxed">
+        Professional audio for live events, corporate productions, and churches across Central Florida.
+      </p>
+    </div>
+    <div>
+      <div class="text-white font-semibold">Contact</div>
+      <div class="mt-3 space-y-2 text-sm text-gray-300">
+        <div>sounddriftaudio@gmail.com</div>
+        <div>787-226-3697</div>
+        <div>Orlando, FL</div>
+      </div>
+    </div>
+    <div>
+      <div class="text-white font-semibold">Availability</div>
+      <p class="mt-3 text-sm text-gray-400 leading-relaxed">
+        Weekends and select weekdays. Fast response for time-sensitive bookings.
+      </p>
+    </div>
+  </div>
+  <div class="py-6 text-center text-xs text-gray-500 border-t border-zinc-800">
+    © <span id="year"></span> SoundDrift Audio. All rights reserved.
+  </div>
+</footer>
+
+<button id="backToTop" class="hidden fixed bottom-5 right-5 bg-zinc-900/90 border border-zinc-700 hover:border-[#E7C87A]/40 text-white px-4 py-2 rounded-xl btnlift">
+  Back to top ↑
+</button>
+
+<div id="toast" class="toast"></div>
+
+<div id="modalBackdrop" class="modal-backdrop">
+  <div id="modal" class="modal">
+    <div class="modal-header">
+      <div id="modalTitle" class="modal-title">Preview</div>
+      <button id="modalClose" class="modal-close" type="button">Close</button>
+    </div>
+    <img id="modalImg" src="" alt="Preview" />
+  </div>
+</div>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+<script src="assets/app.js"></script>
+
+</body>
+</html>

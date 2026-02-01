@@ -1,0 +1,1 @@
+Upload ALL files + the assets/ folder to your GitHub repo root. Add your logo as logo.png next to index.html.
